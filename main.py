@@ -9,20 +9,41 @@
 #
 # print(sum)
 
-def factorial(n):
+# def factorial(n):
+#
+#     result = 1
+#     if n > 0:
+#         for i in range(1, n):
+#             result = result * i
+#         return result
+#
+#     else:
+#         return None
+#
+# rez = factorial(5)
+#
+# print(rez)
 
-    result = 1
-    if n > 0:
-        for i in range(1, n):
-            result = result * i
-        return result
+def sequence_sum(start: int, end: int) -> int or None:
 
-    else:
-        return None
+    if start and end == "":  return None
 
-rez = factorial(5)
+    summ = 0
 
-print(rez)
+    for i in range(end):
+        summ = summ + i
+
+    return summ
+
+summ = sequence_sum(4, 10)
+print(summ)
+
+
+
+
+
+
+
 
 
 
