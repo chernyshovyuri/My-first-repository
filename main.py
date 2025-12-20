@@ -24,36 +24,51 @@
 #
 # print(rez)
 
-def sequence_sum(start: int, end: int) -> int or None:
+# def sequence_sum(start: int, end: int) -> int or None:
+#
+#     if start and end == "":  return None
+#
+#     summ = 0
+#
+#     for i in range(end):
+#         summ = summ + i
+#
+#     return summ
+#
+# summ = sequence_sum(4, 10)
+# print(summ)
+#
+#
+# def sequence_sum(start: int, end: int) -> int or None:
+#
+#     if start and end == "":  return None
+#
+#     summ = 0
+#
+#     for i in range(start, end):
+#         summ = summ + i
+#
+#     return summ
+#
+# summ = sequence_sum(4, 10)
+# print(summ)
 
-    if start and end == "":  return None
 
-    summ = 0
+import math
 
-    for i in range(end):
-        summ = summ + i
+def pifagorka(a: float, b: float) -> float or None:
 
-    return summ
+    if  a > 0 and b > 0:
 
-summ = sequence_sum(4, 10)
-print(summ)
+        c = math.sqrt(a**2 + b**2)
 
+        return c
 
-def sequence_sum(start: int, end: int) -> int or None:
+    else:
+        return None
 
-    if start and end == "":  return None
-
-    summ = 0
-
-    for i in range(start, end):
-        summ = summ + i
-
-    return summ
-
-summ = sequence_sum(4, 10)
-print(summ)
-
-
+pif = pifagorka(5 , 10)
+print(pif)
 
 
 
